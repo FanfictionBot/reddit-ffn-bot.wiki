@@ -1,11 +1,9 @@
 
-###**USAGE, TIPS, AND TRICKS**
-
 #### SUPPORTED WEBSITES:
-#### *`linkffn(...)`* ([fanfiction.net](https://www.fanfiction.net/))
-#### *`linkao3(...)`* ([archiveofourown.org](http://archiveofourown.org/))
-#### *`linkffa(...)`* ([hpfanficarchive.com](http://www.hpfanficarchive.com/stories/))
-#### *`linkfp(...)`* ([fictionpress.com](https://www.fictionpress.com/))
+##### *`linkffn(...)`* ([fanfiction.net](https://www.fanfiction.net/))
+##### *`linkao3(...)`* ([archiveofourown.org](http://archiveofourown.org/))
+##### *`linkffa(...)`* ([hpfanficarchive.com](http://www.hpfanficarchive.com/stories/))
+##### *`linkfp(...)`* ([fictionpress.com](https://www.fictionpress.com/))
 
 &nbsp;
 
