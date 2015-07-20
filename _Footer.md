@@ -1,0 +1,1 @@
+\[[Usage](https://github.com/tusing/reddit-ffn-bot/wiki/Usage)\]
