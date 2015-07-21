@@ -24,14 +24,14 @@
 
 
 
-#### *Calling the bot:*
+#### Calling the bot:
 
 ***To link Harry Potter and the Natural 20:***
 
 * You can use the **name of the story**.
 * You can use the **author name** in the link request for more accuracy. This is *especially* helpful if your requested fic has a generic name.
-* You can use **direct links**.
-* You can use the **story ID**.
+* _(100% accurate)_ You can use **direct links**.
+* _(100% accurate)_ You can use the **story ID**.
 
 You can expect the *last two methods to be the* ***most accurate***.
 
