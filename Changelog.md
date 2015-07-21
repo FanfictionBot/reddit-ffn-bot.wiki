@@ -1,12 +1,17 @@
 ##### Guide: **(U)** = usage/aesthetic improvement; **(B)** = backend improvement
 
-# v1.1.1 - Mon, 20th July 2015
+# Releases
+## v1.1.1 - Mon, 20th July 2015
 * **(U)** Updated footer as requested in #77
 * **(B)** Added a versioning system
 
-# v1.1.0 - Sun, 19th July 2015
+## v1.1.0 - Sun, 19th July 2015
 * **(U)** Made footer smaller.
 * **(U)** Added ffnbot!parent [(see "Usage")](https://github.com/tusing/reddit-ffn-bot/wiki/Usage)
 * **(B)** Added Changelog
 * **(B)** Lots of refactoring
 * **(B)** Switched from parsing hottest submissions into newest entries of comments and submissions.
+
+# Upcoming Features
+* **(B)** We now use multiple search engines. We expect that the amount of requests to google will now be sufficiently less to avoid being banned. Currently implemented are Google, Bing, Yahoo and DuckDuckGo.
+* **(B)** We now don't wait between successful requests.
