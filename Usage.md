@@ -65,7 +65,7 @@ ffnbot!directlinks
 
 > ---
 
-> **Bot updated 7/20/15!** **|** \[[Usage][1]\] | \[[Changelog][2]\] | \[[Issues][3]\] | \[[GitHub][4]\]
+> **Bot updated MM/DD/YY!** **|** \[[Usage][1]\] | \[[Changelog][2]\] | \[[Issues][3]\] | \[[GitHub][4]\]
 [1]: https://github.com/tusing/reddit-ffn-bot/wiki/Usage       "How to use the bot"
 [2]: https://github.com/tusing/reddit-ffn-bot/wiki/Changelog   "What changed until now"
 [3]: https://github.com/tusing/reddit-ffn-bot/issues/          "Bugs? Suggestions? Enter them here!"
@@ -119,7 +119,7 @@ Check out these awesome fics! linkffn(By the Divining Light; Conlaodh's Song)
 
 > ---
 
-> **Bot updated 7/20/15!** **|** \[[Usage][1]\] | \[[Changelog][2]\] | \[[Issues][3]\] | \[[GitHub][4]\]
+> **Bot updated MM/DD/YY!** **|** \[[Usage][1]\] | \[[Changelog][2]\] | \[[Issues][3]\] | \[[GitHub][4]\]
 [1]: https://github.com/tusing/reddit-ffn-bot/wiki/Usage       "How to use the bot"
 [2]: https://github.com/tusing/reddit-ffn-bot/wiki/Changelog   "What changed until now"
 [3]: https://github.com/tusing/reddit-ffn-bot/issues/          "Bugs? Suggestions? Enter them here!"
