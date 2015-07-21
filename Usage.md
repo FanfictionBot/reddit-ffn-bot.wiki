@@ -51,17 +51,27 @@ linkffn(8096183)
 [Check out this awesome fic!](https://www.fanfiction.net/s/8096183/1/Harry-Potter-and-the-Natural-20)
 ffnbot!directlinks
 ```
-> [***Harry Potter and the Natural 20***](https://www.fanfiction.net/s/8096183/1/Harry-Potter-and-the-Natural-20) by [*Sir Poley*](https://www.fanfiction.net/u/3989854/Sir-Poley)
->
-> >Milo, a genre-savvy D&amp;D Wizard and Adventurer Extraordinaire is forced to attend Hogwarts, and soon finds himself plunged into a new adventure of magic, mad old Wizards, metagaming, misunderstandings, and munchkinry. Updates Fridays.
->
-> >Fiction  T - English - Chapters: 72   - Words: 301,307 - Reviews: 5,265 - Favs: 3,749 - Follows: 4,307 - Updated: 2/275/7/2012 - id: 8096183
->
->
->
-> *Read usage tips and tricks  [here](https://github.com/tusing/reddit-ffn-bot/blob/master/README.md).*
 
-&nbsp;
+
+
+> [***Harry Potter and the Natural 20***](http://www\.fanfiction\.net/s/8096183/1/) by [*Sir Poley*](https://www\.fanfiction\.net/u/3989854/Sir\-Poley)
+
+> > Milo, a genre\-savvy D&amp;D Wizard and Adventurer Extraordinaire is forced to attend Hogwarts, and soon finds himself plunged into a new adventure of magic, mad old Wizards, metagaming, misunderstandings, and munchkinry\. Updates Fridays\.
+
+> <sup>*Site*: [fanfiction.net][75503992:site] **|** *Category*: Harry Potter + Dungeons and Dragons Crossover **|** *Rated*: Fiction  T **|** *Chapters*: 72 **|** *Words*: 301,307 **|** *Reviews*: 5,303 **|** *Favs*: 3,805 **|** *Follows*: 4,373 **|** *Updated*: 2/27 **|** *Published*: 5/7/2012 **|** *id*: 8096183  **|** *Language*: English **|** *Download*: [EPUB][75503992:epub]</sup>
+[75503992:site]: http://www.fanfiction.net/
+[75503992:epub]: http://ficsave.com/?story_url=https://www.fanfiction.net/s/8096183&amp;format=epub&amp;auto_download=yes
+
+
+> ---
+
+> **Bot updated 7/20/15!** **|** \[[Usage][1]\] | \[[Changelog][2]\] | \[[Issues][3]\] | \[[GitHub][4]\]
+[1]: https://github.com/tusing/reddit-ffn-bot/wiki/Usage       "How to use the bot"
+[2]: https://github.com/tusing/reddit-ffn-bot/wiki/Changelog   "What changed until now"
+[3]: https://github.com/tusing/reddit-ffn-bot/issues/          "Bugs? Suggestions? Enter them here!"
+[4]: https://github.com/tusing/reddit-ffn-bot/                 "Fork me on GitHub"
+
+
 
 **You can namedrop multiple links in a comment.**
 **You can separate queries with semicolons.**
@@ -73,21 +83,44 @@ or
 
 Check out these awesome fics! linkffn(By the Divining Light; Conlaodh's Song)
 ```
-> [***By the Divining Light***](https://www.fanfiction.net/s/5201703/1/By-the-Divining-Light) by [*enembee*](https://www.fanfiction.net/u/980211/enembee)
->
-> >Book 1. Follow Harry and Dumbledore as they descend into the depths of Old Magic seeking power and redemption in equal measure. En route they encounter ancient enchantments, a heliopath and an evil that could burn the world.
->
-> >Fiction  T - English - Fantasy/Adventure -  Harry P., Albus D. - Chapters: 6   - Words: 24,970 - Reviews: 127 - Favs: 518 - Follows: 168 - Updated: 1/23/20107/8/2009 - Status: Complete - id: 5201703
->
->
->
-> [***Conlaodh's Song***](https://www.fanfiction.net/s/5971274/1/Conlaodh-s-Song) by [*enembee*](https://www.fanfiction.net/u/980211/enembee)
->
-> >Book 2. As the Second War begins, Voldemort becomes obsessed with harnessing the realm of Old Magic to his own ends. Meanwhile, Harry has to contend with the Ministry, ancient foes and the machinations of a world he barely understands.
->
-> >Fiction  T - English - Fantasy/Adventure -  Harry P., Luna L. - Chapters: 13   - Words: 57,777 - Reviews: 201 - Favs: 470 - Follows: 283 - Updated: 4/28/20115/14/2010 - Status: Complete - id: 5971274
->
->
->
->
-> *Read usage tips and tricks  [here](https://github.com/tusing/reddit-ffn-bot/blob/master/README.md).*
+
+> [***Conlaodh's Song***](http://www\.fanfiction\.net/s/5971274/1/) by [*enembee*](https://www\.fanfiction\.net/u/980211/enembee)
+
+
+
+
+
+
+> > Book 2\. As the Second War begins, Voldemort becomes obsessed with harnessing the realm of Old Magic to his own ends\. Meanwhile, Harry has to contend with the Ministry, ancient foes and the machinations of a world he barely understands\.
+
+> <sup>*Site*: [fanfiction.net][75650160:site] **|** *Category*: Harry Potter **|** *Rated*: Fiction  T **|** *Chapters*: 13 **|** *Words*: 57,777 **|** *Reviews*: 201 **|** *Favs*: 472 **|** *Follows*: 285 **|** *Updated*: 4/28/2011 **|** *Published*: 5/14/2010 **|** *Status*: Complete **|** *id*: 5971274  **|** *Language*: English **|** *Genre*: Fantasy/Adventure **|** *Characters*: Harry P., Luna L. **|** *Download*: [EPUB][75650160:epub]) </sup>
+[75650160:site]: http://www.fanfiction.net/
+[75650160:epub]: http://ficsave.com/?story_url=https://www.fanfiction.net/s/5971274/1/Conlaodh-s-Song&amp;format=epub&amp;auto_download=yes
+
+
+> ---
+
+
+
+
+> [***By the Divining Light***](http://www\.fanfiction\.net/s/5201703/1/) by [*enembee*](https://www\.fanfiction\.net/u/980211/enembee)
+
+
+
+
+
+
+> > Book 1\. Follow Harry and Dumbledore as they descend into the depths of Old Magic seeking power and redemption in equal measure\. En route they encounter ancient enchantments, a heliopath and an evil that could burn the world\.
+
+> <sup>*Site*: [fanfiction.net][76860328:site] **|** *Category*: Harry Potter **|** *Rated*: Fiction  T **|** *Chapters*: 6 **|** *Words*: 24,970 **|** *Reviews*: 127 **|** *Favs*: 523 **|** *Follows*: 167 **|** *Updated*: 1/23/2010 **|** *Published*: 7/8/2009 **|** *Status*: Complete **|** *id*: 5201703  **|** *Language*: English **|** *Genre*: Fantasy/Adventure **|** *Characters*: Harry P., Albus D. **|** *Download*: [EPUB][76860328:epub]</sup>
+[76860328:site]: http://www.fanfiction.net/
+[76860328:epub]: http://ficsave.com/?story_url=https://www.fanfiction.net/s/5201703/1/By-the-Divining-Light&amp;format=epub&amp;auto_download=yes
+
+
+> ---
+
+> **Bot updated 7/20/15!** **|** \[[Usage][1]\] | \[[Changelog][2]\] | \[[Issues][3]\] | \[[GitHub][4]\]
+[1]: https://github.com/tusing/reddit-ffn-bot/wiki/Usage       "How to use the bot"
+[2]: https://github.com/tusing/reddit-ffn-bot/wiki/Changelog   "What changed until now"
+[3]: https://github.com/tusing/reddit-ffn-bot/issues/          "Bugs? Suggestions? Enter them here!"
+[4]: https://github.com/tusing/reddit-ffn-bot/                 "Fork me on GitHub"
