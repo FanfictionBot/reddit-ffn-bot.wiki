@@ -28,10 +28,10 @@
 
 ***To link Harry Potter and the Natural 20:***
 
-* You can use the **name of the story**. (A bad idea if your story is generically named - try another method!)
-* You can use the **author name** in the link request for more accuracy. This is *especially* helpful if your requested fic has a generic name. (Almost always accurate.)
-* **(100% accurate)** You can use **direct links**.
-* **(100% accurate)** You can use the **story ID**.
+* You can use the **name of the story**. _(A bad idea if your story is generically named - try another method!)_
+* You can use the **author name** in the link request for more accuracy. This is *especially* helpful if your requested fic has a generic name. _(Almost always accurate.)_
+* You can use **direct links or the URL**. _(100% accurate!)_
+* You can use the **story ID**. _(100% accurate!)_
 
 You can expect the *last two methods to be the* ***most accurate***.
 
