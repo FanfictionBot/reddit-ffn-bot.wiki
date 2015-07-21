@@ -1,6 +1,6 @@
 ##### Guide: **(U)** = usage/aesthetic improvement; **(B)** = backend improvement
 
-# v1.1.1 - Sun, 19th July 2015
+# v1.1.1 - Mon, 20th July 2015
 * **(U)** Updated footer as requested in #77
 * **(B)** Added a versioning system
 
