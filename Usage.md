@@ -5,8 +5,6 @@
 ##### *`linkffa(...)`* ([hpfanficarchive.com](http://www.hpfanficarchive.com/stories/))
 ##### *`linkfp(...)`* ([fictionpress.com](https://www.fictionpress.com/))
 
-
-
 ***
 
 
@@ -15,6 +13,7 @@
 _**Tags work by adding them into any comment or post.** They are as follows:_
 * ```ffnbot!directlinks``` will parse any  links (or hyperlink) to any supported website and generate a reply similar to the examples below. **Useful if you want to use hyperlinks in your post instead of manually calling the bot with ```linksite(...)```.**
 * ```ffnbot!parent``` will call ffnbot!directlinks on the parent comment. Useful for when someone doesn't use the bot - you can just reply to their comment with ffnbot!directlinks and the bot will generate a reply
+* ```ffnbot!ignore``` Use it if you specifically do not want the comment to be parsed by the bot. Even ```ffnbot!parent``` will not parse your comment.
 * To hide a tag, you can add a bunch of ```^``` to subscript the tag away. So you could do ```^^^^^^^^^^^^^^^^^ffnbot!directlinks``` to use that tag and have it not appear in your comment! **Useful if you're crazy about aesthetics.**
 
 
@@ -32,8 +31,6 @@ _**Tags work by adding them into any comment or post.** They are as follows:_
 * You can use the **author name** in the link request for more accuracy. This is *especially* helpful if your requested fic has a generic name. _(Almost always accurate.)_
 * You can use **direct links or the URL**. _(100% accurate!)_
 * You can use the **story ID**. _(100% accurate!)_
-
-You can expect the *last two methods to be the* ***most accurate***.
 
 
 ***Thus, the following will all yield the same result.***
