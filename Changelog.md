@@ -1,10 +1,5 @@
 ##### Guide: **(U)** = usage/aesthetic improvement; **(B)** = backend improvement
 
-# Releases
-## v1.1.2 - Fri, 24th July 2015
-* **(U)** Fanfiction downloads are now direct downloads! (They were previously routed through FicSave for FFNet)
-
-
 ## v1.1.1 - Mon, 20th July 2015
 * **(U)** Updated footer as requested in #77
 * **(B)** Added a versioning system
