@@ -4,7 +4,7 @@
 
 
 ## v1.1.2 - Fri, 24th July 2015
-* **(U)** Fanfiction.net downloads are now direct downloads! (They were previously routed through FicSave, which took forever and was quite slow)
+* **(U)** Fanfiction.net downloads are now direct downloads! (They were previously routed through FicSave, which was quite slow)
 
 ## v1.1.0 - Sun, 19th July 2015
 * **(U)** Made footer smaller.
