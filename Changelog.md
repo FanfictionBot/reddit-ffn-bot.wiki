@@ -4,7 +4,7 @@
 
 ## v1.2.0 - Sun, 6th September 2015
 * **(U)** You can now delete a bot comment with ```ffnbot!delete```! 
-* Wait times in between replies have been reduced. Expect (slightly) faster bot replies.
+* **(B)** Wait times in between replies have been reduced. Expect (slightly) faster bot replies.
 
 
 ## v1.1.2 - Fri, 24th July 2015
