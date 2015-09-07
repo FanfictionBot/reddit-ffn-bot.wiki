@@ -15,7 +15,8 @@ _**Tags work by adding them into any comment or post.** They are as follows:_
 * _**```ffnbot!submissionlink```**_ will parse the link of the submission to any supported website and will generate a reply for it.
 * _**```ffnbot!parent```**_ will call ```ffnbot!directlinks``` and ```ffnbot!submissionlink``` on the parent comment. **Useful for when someone doesn't use the bot** - you can just reply to their comment with ffnbot!directlinks and the bot will generate a reply
 * _**```ffnbot!ignore```**_ will make sure the bot will not parse your comment. **Use if you do not want the bot to create a reply even if someone else wants to see the full bot reply by calling ```ffnbot!parent```.**
-
+* _**```ffnbot!delete```**_ will delete a bot comment. **Use for comments that spoil stuff!**
+* _**```ffnbot!refresh```**_ will refresh bot comments. **Use if you've edited your post or in general want the bot to update it's comment!**
 
 To hide a tag, you can add a bunch of ```^``` to subscript the tag away. So you could do ```^^^^^^^^^^^^^^^^^ffnbot!directlinks``` to use that tag and have it not appear in your comment! **Useful for aesthetics.**
 
