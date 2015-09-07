@@ -1,18 +1,18 @@
-##### Guide: **(U)** = usage/aesthetic improvement; **(B)** = backend improvement
+##### Guide: **(+)** = New feature; **(U)** = aesthetic improvement; **(B)** = backend improvement
 
 # Releases
 
 ## v1.3.0 - Mon, 7th September 2015
-* **(U)** Use *```ffnbot!refresh```* to refresh bot replies (eg. if you've edited your comment).
-* **(U)** You can now delete a bot comment with *```ffnbot!delete```*! 
+* **(+)** Use *```ffnbot!refresh```* to refresh bot replies (eg. if you've edited your comment).
+* **(+)** You can now delete a bot comment with *```ffnbot!delete```*! 
 * **(B)** Wait times in between replies have been reduced. Expect (slightly) faster bot replies.
 
 ## v1.1.2 - Fri, 24th July 2015
-* **(U)** Fanfiction.net downloads are now direct downloads! (They were previously routed through FicSave, which was quite slow)
+* **(+)** Fanfiction.net downloads are now direct downloads! (They were previously routed through FicSave, which was quite slow)
 
 ## v1.1.0 - Sun, 19th July 2015
+* **(+)** Added ffnbot!parent [(see "Usage")](https://github.com/tusing/reddit-ffn-bot/wiki/Usage)
 * **(U)** Made footer smaller.
-* **(U)** Added ffnbot!parent [(see "Usage")](https://github.com/tusing/reddit-ffn-bot/wiki/Usage)
 * **(B)** Added Changelog
 * **(B)** Lots of refactoring
 * **(B)** Switched from parsing hottest submissions into newest entries of comments and submissions.
