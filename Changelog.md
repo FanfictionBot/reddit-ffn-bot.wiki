@@ -1,4 +1,4 @@
-##### Guide: **(+)** = New feature; **(U)** = aesthetic improvement; **(B)** = backend improvement
+##### Guide: **(+)** = New feature; **(A)** = aesthetic improvement; **(B)** = backend improvement
 
 # Releases
 
@@ -12,7 +12,7 @@
 
 ## v1.1.0 - Sun, 19th July 2015
 * **(+)** Added ffnbot!parent [(see "Usage")](https://github.com/tusing/reddit-ffn-bot/wiki/Usage)
-* **(U)** Made footer smaller.
+* **(A)** Made footer smaller.
 * **(B)** Added Changelog
 * **(B)** Lots of refactoring
 * **(B)** Switched from parsing hottest submissions into newest entries of comments and submissions.
