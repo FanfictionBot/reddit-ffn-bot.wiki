@@ -22,10 +22,10 @@
 * **(B)** Switched from parsing hottest submissions into newest entries of comments and submissions.
 
 # Upcoming Features
+* **(C)** ffnbot!parent now deletes previous posts.
+* **(C)** ffnbot!delete will only work on replies replying to your comments/submissions.
 * **(B)** We now use multiple search engines. We expect that the amount of requests to google will now be sufficiently less to avoid being banned. Currently implemented are Google, Bing, Yahoo and DuckDuckGo.
 * **(B)** We now don't wait between successful requests.
 * **(B)** Moved querying of new submissions and comments into another thread. Less comments will be missed.
 * **(B)** All comments are checked now.
 * **(B)** And lots of refactoring
-* **(B)** ffnbot!parent now deletes previous posts.
-* **(
