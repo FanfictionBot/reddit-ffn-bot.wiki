@@ -29,3 +29,5 @@
 * **(B)** Moved querying of new submissions and comments into another thread. Less comments will be missed.
 * **(B)** All comments are checked now.
 * **(B)** And lots of refactoring
+* **(B)** We now use config files.
+* **(B)** We now use the OAuth API.
