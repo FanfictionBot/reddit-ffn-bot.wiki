@@ -1,4 +1,8 @@
-##### Guide: **(+)** = New feature; **(A)** = aesthetic improvement; **(B)** = backend improvement
+##### Guide
+* **(+)** - New feature
+* **(C)** - Feature change
+* **(A)** - Aesthetic improvement
+* **(B)** - Backend improvement
 
 # Releases
 
@@ -23,3 +27,5 @@
 * **(B)** Moved querying of new submissions and comments into another thread. Less comments will be missed.
 * **(B)** All comments are checked now.
 * **(B)** And lots of refactoring
+* **(B)** ffnbot!parent now deletes previous posts.
+* **(
