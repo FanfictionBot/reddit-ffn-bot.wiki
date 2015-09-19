@@ -1,7 +1,7 @@
 ##### Guide
 * **(+)** - New feature
 * **(C)** - Feature change
-* **(A)** - Aesthetic improvement
+* **(F)** - Fix or minor improvements
 * **(B)** - Backend improvement
 
 # Releases
@@ -16,7 +16,7 @@
 
 ## v1.1.0 - Sun, 19th July 2015
 * **(+)** Added ffnbot!parent [(see "Usage")](https://github.com/tusing/reddit-ffn-bot/wiki/Usage)
-* **(A)** Made footer smaller.
+* **(F)** Made footer smaller.
 * **(B)** Added Changelog
 * **(B)** Lots of refactoring
 * **(B)** Switched from parsing hottest submissions into newest entries of comments and submissions.
@@ -25,6 +25,7 @@
 * **(+)** ffnbot!disable will disable the bot for the whole submission. Only enabled in opening posts.
 * **(C)** ffnbot!parent now deletes previous posts.
 * **(C)** ffnbot!delete will only work on replies replying to your comments/submissions.
+* **(F)** AO3 does not include the summary any more. Thanks jimbo
 * **(B)** We now use multiple search engines. We expect that the amount of requests to google will now be sufficiently less to avoid being banned. Currently implemented are Google, Bing, Yahoo and DuckDuckGo.
 * **(B)** We now don't wait between successful requests.
 * **(B)** Moved querying of new submissions and comments into another thread. Less comments will be missed.
