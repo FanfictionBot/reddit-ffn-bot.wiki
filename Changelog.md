@@ -34,3 +34,4 @@
 * **(B)** We now use config files.
 * **(B)** We now use the OAuth API.
 * **(B)** We now support groups of stories. Actual implementations may follow.
+* **(B)** We implemented our own google scraper as the old one broke in Python 3.5
