@@ -7,7 +7,7 @@
 # Releases
 
 ## v1.4.0 - Sun, 10th January 2016
-* **(+)** Adult FanFiction is now supported.
+* **(+)** Adult FanFiction is now supported (direct links and ID support only).
 * **(C)** To prevent abuse, people can only delete calls to the bot they made.
 * **(F)** AO3 Author Notes formatting fixed.
 * **(B)** A basic logging system has been added.
