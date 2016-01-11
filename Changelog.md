@@ -6,6 +6,14 @@
 
 # Releases
 
+## v1.4.0 - Sun, 10th January 2016
+* **(+)** Adult FanFiction is now supported.
+* **(C)** To prevent abuse, people can only delete calls to the bot they made.
+* **(F)** AO3 Author Notes formatting fixed.
+* **(B)** A basic logging system has been added.
+* **(B)** Scrapers for other search engines added.
+* **(B)** Much of the code has been refactored.
+
 ## v1.3.0 - Mon, 7th September 2015
 * **(+)** Use *```ffnbot!refresh```* to refresh bot replies (eg. if you've edited your comment).
 * **(+)** You can now delete a bot comment with *```ffnbot!delete```*! 
