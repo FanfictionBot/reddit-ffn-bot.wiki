@@ -6,6 +6,10 @@
 
 # Releases
 
+## v1.3.5 - Mon, 7th September 2015
+* **(+)** **MOBI download support for AO3 and FFN/FFA!**
+* **(B)** Much more accurate download link finding for AO3!
+
 ## v1.4.0 - Sun, 10th January 2016
 * **(+)** Adult FanFiction is now supported (*direct link support only*). (```linkaff(subdomain:ID)``` will also work).
 * **(C)** To prevent abuse, people can only delete calls to the bot they made.
