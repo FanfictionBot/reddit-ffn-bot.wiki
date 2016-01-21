@@ -7,7 +7,7 @@
 # Releases
 
 ## v1.3.5 - Mon, 7th September 2015
-* **(+)** **MOBI download support for AO3 and FFN/FFA/FP!**
+* **(+)** **MOBI download support for AO3 and FFN/AO3/FP!**
 * **(B)** Much more accurate download link finding for AO3!
 
 ## v1.4.0 - Sun, 10th January 2016
