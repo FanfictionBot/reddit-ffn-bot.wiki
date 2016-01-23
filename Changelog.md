@@ -6,6 +6,9 @@
 
 # Releases
 
+## v1.3.6 - Sat, 23rd January 2016
+* **(+)** PM request support!
+
 ## v1.3.5 - Mon, 20th January 2016
 * **(+)** **MOBI download support for AO3 and FFN/AO3/FP!**
 * **(F)** Better AO3 result formatting.
