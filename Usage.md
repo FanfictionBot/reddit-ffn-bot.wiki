@@ -4,7 +4,7 @@
 ##### *`linkao3(...)`* ([archiveofourown.org](http://archiveofourown.org/))
 ##### *`linkffa(...)`* ([hpfanficarchive.com](http://www.hpfanficarchive.com/stories/))
 ##### *`linkfp(...)`* ([fictionpress.com](https://www.fictionpress.com/))
-
+##### *`linkaff(...)`* ([adult-fanfiction.org](http://www.adult-fanfiction.org))
 ***
 
 
