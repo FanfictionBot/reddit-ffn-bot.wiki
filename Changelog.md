@@ -11,7 +11,7 @@
 Noticeable front-end (user-facing) improvements:
 * **(F)** Replies are finally **in order**! The bot will reply in the same order that you list your stories! This was one of the most commonly requested features and the most frustrating aspect of the bot as reported by many users.
 * **(C)** The story limit per user has been lifted from 30 fics per day to 60.
-* **(F)** `linksub` actually works now. Use this feature to recommend *all fics from a thread* (with v2.0.0+ bot comments). Take a look: **linksub(https://www.reddit.com/r/HPfanfiction/comments/88rq4j/unique_well_done_fics/)**. You can recommend multiple threads like this, separated by semicolons. You can also use hyperlinks or just the sub ID `88rq4j` in the parentheses when using this, instead of the full URL.
+* **(F)** `linksub` actually works now. Use this feature to recommend *all fics from a thread* (with v2.0.0+ bot comments). You can recommend multiple threads like this, separated by semicolons. You can also use hyperlinks or just the sub ID (eg. `88rq4j`) in the parentheses when using this, instead of the full URL.
 * **(F)** Context markers like ffnbot\!slim, ffnbot\!refresh also work better now.
 * **(+)** Replies will be much faster!
 * **(F)** Links should look better on the official iOS app. Still not perfect because the official app has many issues. I'd recommend you switch to [Apollo](https://itunes.apple.com/app/id979274575) if you're using Reddit on iOS!
