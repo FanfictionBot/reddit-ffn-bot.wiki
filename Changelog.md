@@ -6,6 +6,24 @@
 
 # Releases
 
+## v2.0.0 - Mon, 2nd April 2014
+
+Noticeable front-end (user-facing) improvements:
+* **(F)** Replies are finally **in order**! The bot will reply in the same order that you list your stories! This was one of the most commonly requested features and the most frustrating aspect of the bot as reported by many users.
+* **(C)** The story limit per user has been lifted from 30 fics per day to 60.
+* **(F)** `linksub` actually works now. Use this feature to recommend *all fics from a thread* (with v2.0.0+ bot comments). Take a look: **linksub(https://www.reddit.com/r/HPfanfiction/comments/88rq4j/unique_well_done_fics/)**. You can recommend multiple threads like this, separated by semicolons. You can also use hyperlinks or just the sub ID `88rq4j` in the parentheses when using this, instead of the full URL.
+* **(F)** Context markers like ffnbot\!slim, ffnbot\!refresh also work better now.
+* **(+)** Replies will be much faster!
+* **(F)** Links should look better on the official iOS app. Still not perfect because the official app has many issues. I'd recommend you switch to [Apollo](https://itunes.apple.com/app/id979274575) if you're using Reddit on iOS!
+
+Back-end improvements:
+* **(B)** Refactor: Code is *much* cleaner.
+* **(B)** Less state: Bot does not need to know which comments it has replied to anymore. (Before this update, the bot was keeping track of 387,804 comments and submissions. Now it keeps track of 1.)
+* **(B)** Streams: Comments on the subreddit are immediately pushed to the bot now.
+* **(B)** OAuth: More secure and less rate limiting by Reddit.
+* **(B)** PRAW 5.4.0: Not using an outdated API anymore.
+* **(B)** Config file support: You don't need to edit the bot's python scripts to customize it.
+
 ## v1.3.6 - Sat, 23rd January 2016
 * **(+)** PM request support!
 
