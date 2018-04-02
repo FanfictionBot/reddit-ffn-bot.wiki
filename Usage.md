@@ -18,7 +18,7 @@
 * **`ffnbot!ignore`** will make sure the bot will not parse your comment. **Use if you do not want the bot to create a reply even if someone else wants to see the full bot reply by calling `ffnbot!parent`.**
 * **`ffnbot!refresh`** will refresh bot comments. **Use if you've edited your post or in general want the bot to update it's comment!** Reply to a comment with fic requests to have the bot delete its prior replies and create new ones.
 
-To hide a tag, you can add a bunch of `^` to subscript the tag away. So you could do `^^^^^^^^^^^^^^^^^ffnbot!directlinks` to use that tag and have it not appear in your comment! **Useful for aesthetics.**
+To hide a tag, you can add a bunch of `^` to superscript the tag away. So you could do `^^^^^^^^^^^^^^^^^ffnbot!directlinks` to use that tag and have it not appear in your comment! **Useful for aesthetics.**
 
 
 
