@@ -6,7 +6,7 @@
 
 # Releases
 
-## v2.0.0 - Mon, 2nd April 2014
+## v2.0.0 - Mon, 2nd April 2018
 
 Noticeable front-end (user-facing) improvements:
 * **(F)** Replies are finally **in order**! The bot will reply in the same order that you list your stories! This was one of the most commonly requested features and the most frustrating aspect of the bot as reported by many users.
