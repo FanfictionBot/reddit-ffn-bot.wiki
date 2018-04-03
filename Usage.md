@@ -41,9 +41,7 @@ To hide a tag, you can add a bunch of `^` to superscript the tag away. So you co
 
 * You can use the `ffnbot!directlinks` tag with links in your post:
 
-
-    [Check out this awesome fic!](https://www.fanfiction.net/s/8096183/1/Harry-Potter-and-the-Natural-20)
-    ffnbot!directlinks
+`[Check out this awesome fic!](https://www.fanfiction.net/s/8096183/1/Harry-Potter-and-the-Natural-20) ffnbot!directlinks`
 
 
 * **`linkffn(By the Divining Light; Conlaodh's Song)`** - You can namedrop **multiple links** in a comment by separating queries with semicolons.
