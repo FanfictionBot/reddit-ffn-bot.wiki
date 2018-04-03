@@ -34,21 +34,12 @@ To hide a tag, you can add a bunch of `^` to superscript the tag away. So you co
 
 ***To link a story:***
 
-* You can use the **name of the story**. (A bad idea if your story is generically named - try another method!)
-* You can use the **author name** in the link request for more accuracy. This is *especially* helpful if your requested fic has a generic name. (Almost always accurate.)
-* You can use **direct links or the URL**. (100% accurate!)
-* You can use the **story ID**. (100% accurate!)
+* **`linkffn(Harry Potter and the Natural 20)`** - you can use the **name of the story**. (A bad idea if your story is generically named - try another method!)
+* **`linkffn(Harry Potter and the Natural 20 by Sir Poley)`** - You can use the **author name** in the link request for more accuracy. This is *especially* helpful if your requested fic has a generic name. (Almost always accurate.)
+* **`linkffn(https://www.fanfiction.net/s/8096183/1/Harry-Potter-and-the-Natural-20)`** - You can use **direct links or the URL**. (100% accurate!)
+* **`linkffn(8096183)`** - You can use the **story ID**. (100% accurate!)
 
-
-***Thus, the following will all yield the same result.***
-
-`linkffn(Harry Potter and the Natural 20)`
-
-`linkffn(Harry Potter and the Natural 20 by Sir Poley)`
-
-`linkffn(https://www.fanfiction.net/s/8096183/1/Harry-Potter-and-the-Natural-20)`
-
-`linkffn(8096183)`
+* You can use the `ffnbot!directlinks` tag with links in your post:
 
     [Check out this awesome fic!](https://www.fanfiction.net/s/8096183/1/Harry-Potter-and-the-Natural-20)
     ffnbot!directlinks
