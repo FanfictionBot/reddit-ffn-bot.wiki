@@ -10,7 +10,6 @@
 
 #### Tags:
 **Tags work by adding them into any comment or post.** They are as follows:
-* **`linksub(SUBMISSION_URL)`** will recommend an entire thread's submissions. Great if you want to recommend every story from a previous thread.
 * **`ffnbot!slim`** removes all metadata from bot replies except story/author name, word count, and download links. Add this tag if you're linking a bunch of fics.
 * **`ffnbot!directlinks`** will parse any  links (or hyperlink) to any supported website and generate a reply similar to the examples below. **Useful if you want to use hyperlinks in your post instead of manually calling the bot with `linksite(...)`.**
 * **`ffnbot!submissionlink`** will parse the link of the submission to any supported website and will generate a reply for it.
@@ -28,6 +27,10 @@ To hide a tag, you can add a bunch of `^` to superscript the tag away. So you co
 
 
 #### Calling the bot:
+
+***To link all stories from a thread:***
+
+* **`linksub(SUBMISSION_URL)`** will recommend an entire thread's submissions. Great if you want to recommend every story from a previous thread.
 
 ***To link a story:***
 
